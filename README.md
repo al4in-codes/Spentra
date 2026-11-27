@@ -54,6 +54,3 @@ schema.sql        MySQL database schema
 
 HTML, MySQL and JavaScript
 
-## License
-
-Add a licence of your choice. On GitHub, choose **Add file, Create new file**, name it `LICENSE`, and click **Choose a license template**.
