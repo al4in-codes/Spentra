@@ -1,8 +1,8 @@
-# Spentra
+# Spentza
 
 **Know Your Money. Own Your Future.**
 
-Spentra is a personal finance web app that turns your monthly income into a daily spending budget. Every payment you record reduces the day's remaining allowance, and an assistant named Penny answers your money questions.
+Spentza is a personal finance web app that turns your monthly income into a daily spending budget. Every payment you record reduces the day's remaining allowance, and an assistant named Penny answers your money questions.
 
 ```
 Daily budget = Monthly income / 30
