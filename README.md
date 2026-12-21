@@ -6,7 +6,7 @@ Spentza is a personal finance web app that turns your monthly income into a dail
 
 ```
 Daily budget = Monthly income / 30
-Example: 1,00,000 / 30 = 3,333 a day. Spend 1,750 and 1,583 is left.
+Example: 1,00,000 / 30 = 3,333 a day. Spend 1,750 and 1,583 is left
 ```
 
 ## Features
