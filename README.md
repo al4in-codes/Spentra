@@ -1,6 +1,6 @@
 # SPENTRA
 
-> **Know Your Money. Own Your Future.**
+> **Know Your Money. Own Your Future**
 
 A neo-brutalist, cosmic-themed personal finance web application that turns your monthly income into a live daily spending allowance (`Monthly Income / 30`). Built with React, TypeScript, Vite, Tailwind CSS v4, Framer Motion, Recharts, Express 5, and Node's built-in `node:sqlite`.
 
