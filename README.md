@@ -1,10 +1,8 @@
-# Spentra
+# Spentza
 
 **Know Your Money. Own Your Future.**
 
 Spentza is a personal finance web app that turns your monthly income into a daily spending budget. Every payment you record reduces the day's remaining allowance, and an assistant named Penny answers your money questions.
-
-**Live site:** https://kaicodes-beer.github.io/Spentra/
 
 ```
 Daily budget = Monthly income / 30
@@ -46,20 +44,9 @@ package.json      Backend dependencies
 .env.example      Backend settings template
 ```
 
-## Run the website
-
-No install or build step is needed. Open `index.html` in a modern browser.
-
-To publish it on GitHub Pages:
-
-1. Keep `index.html` at the top level of the repository.
-2. Go to **Settings, Pages**, set **Source** to **Deploy from a branch**, choose `main` and `/ (root)`, then **Save**.
-3. Leave the **Custom domain** box empty unless you own a domain.
-4. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/REPO-NAME/`.
-
 ## Privacy and security
 
-- Spentra never asks for bank passwords, UPI PINs or OTPs.
+- Spentza never asks for bank passwords, UPI PINs or OTPs.
 - There is no live bank connection. Payments are entered by hand.
 - On the website, data is stored in the browser on your device only. It does not sync, and clearing browser data erases it.
 - Passwords are salted and hashed before storage.
